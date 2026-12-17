@@ -1,7 +1,7 @@
 accounts = []
 starting_acc_number = 1001
 
-print("Welcome to m y personalised Banking Management System")
+print("Welcome to my personalised Banking Management System")
 
 while True:
     print("\n==== FUEL BANK ====")
