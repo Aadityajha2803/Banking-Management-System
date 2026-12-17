@@ -3,12 +3,6 @@ starting_acc_number = 1001
 
 print("Welcome to m y personalised Banking Management System")
 
-def find_acc_number(acc_num):
-    for acc in accounts:
-        if acc["acc_num"] == acc_num:
-            return acc
-    return None
-
 while True:
     print("\n==== FUEL BANK ====")
     print("1. Create Account")
@@ -23,4 +17,3 @@ while True:
     except ValueError:
         print("Please enter a valid choice")
         continue
-    
