@@ -1,10 +1,8 @@
-import bank_data
 from choice1 import create_account
 from choice2 import depositing_money
 from choice3 import withdrawing_money
-
-accounts = []
-starting_acc_number = 1001
+from choice4 import check_balance
+from choice5 import show_history
 
 print("Welcome to my personalised Banking Management System")
 
@@ -29,6 +27,12 @@ while True:
         depositing_money()
     elif choice == 3:
         withdrawing_money()
+    elif choice == 4:
+        check_balance()
+    elif choice == 5:
+        show_history()
     elif choice == 6:
         print("Thank you for choosing FUEL bank")
         break
+    else:
+        print("Please enter a choice between 1 and 6")
